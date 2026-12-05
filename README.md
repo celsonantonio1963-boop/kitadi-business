@@ -1,28 +1,38 @@
-# KITADI BUSINESS — Website Starter v2
+# KITADI BUSINESS — Website v2
 
-A KITADI BUSINESS compra artigos de ouro aos clientes. O website tem um único percurso comercial: o visitante informa que pretende vender o seu artigo, responde a um questionário curto e segue para o WhatsApp.
+A KITADI BUSINESS compra artigos de ouro aos clientes. O website tem **um único percurso comercial público: vender o artigo à KITADI**.
 
-## Mensagem
-**“O ouro é ouro mesmo quando está coberto de poeira.”**
+## Experiência
+1. O visitante percebe imediatamente que compramos ouro.
+2. Clica em “Quero vender o meu ouro”.
+3. Responde a um questionário curto.
+4. Confirma os dados.
+5. É encaminhado para o WhatsApp com uma mensagem preparada.
 
-O cartaz de referência anuncia compra de barras, anéis, correntes, moedas e brincos, e destaca discrição, confiança e segurança.
+## Artigos anunciados no cartaz
+- Barras
+- Anéis
+- Correntes
+- Moedas
+- Brincos
+- Outro (para não excluir artigos não ilustrados)
 
-## Tecnologia
-HTML5 + CSS3 + JavaScript vanilla. Mobile-first, responsivo e sem dependências obrigatórias. Abrir `index.html` num navegador moderno.
+Estado: Novo, Usado ou Danificado. Não perguntar quilates: a qualificação técnica é feita pela equipa.
+
+## Stack
+HTML5 + CSS3 + JavaScript vanilla. Sem framework obrigatório. Mobile-first e responsivo em smartphone, tablet e computador.
 
 ## Ficheiros
-- `index.html`: website.
-- `styles.css`: identidade visual e responsividade.
-- `app.js`: questionário e encaminhamento WhatsApp.
+- `index.html`, `styles.css`, `app.js`: website.
 - `CLAUDE.md`: instruções para Claude Code.
-- `docs/`: especificação completa.
+- `docs/`: especificação, fluxos, identidade e plano técnico.
+- `assets/README.md`: referência ao cartaz fornecido.
 
-## Questionário
-Tipo de artigo (barras, anéis, correntes, moedas, brincos ou outro), estado (novo/usado/danificado), peso aproximado opcional, nome, telefone, particular/empresa e aceitação dos termos/consentimento.
+## Executar
+Abrir `index.html` num navegador moderno ou usar Live Server no VS Code.
 
-**Não perguntar quilates.** A avaliação técnica é responsabilidade da equipa.
+## WhatsApp
+Configurar o número oficial em `app.js`, no formato internacional apenas dígitos. Os números apresentados no cartaz são 940 979 348 e 923 690 461; confirmar com a empresa qual será o número principal e o indicativo correcto antes de publicar.
 
-## Configuração
-Editar `WHATSAPP_NUMBER` em `app.js` com o número oficial em formato internacional, apenas dígitos. O cartaz mostra 940 979 348 e 923 690 461; confirmar qual é o principal antes da publicação.
-
-O formulário prepara uma mensagem; não afirma que o pedido foi guardado numa base de dados. A avaliação e qualquer proposta dependem de verificação e confirmação pela KITADI BUSINESS.
+## Limites
+O formulário é uma pré-qualificação, não uma avaliação de autenticidade, pureza, proveniência ou preço. Não promete pagamento imediato nem aceitação definitiva. Termos e política de privacidade devem ser validados antes do lançamento.
