@@ -1,18 +1,42 @@
 <!doctype html>
 <html lang="pt">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101010">
-<meta name="description" content="A KITADI BUSINESS compra artigos de ouro. Solicite uma avaliação de forma simples, discreta e segura.">
-<title>KITADI BUSINESS | Compramos ouro</title><link rel="stylesheet" href="styles.css">
+<meta name="description" content="A KITADI BUSINESS compra artigos de ouro. Inicie a sua solicitação de avaliação de forma simples, discreta e segura.">
+<title>KITADI BUSINESS | Compramos ouro</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="#"><span class="brand-mark">◇</span><span class="brand-name">KITADI <b>BUSINESS</b></span></a><span class="header-note">LUANDA · ANGOLA</span></header>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="KITADI BUSINESS início"><span class="brand-mark">◇</span><span>KITADI <b>BUSINESS</b></span></a>
+  <span class="location">LUANDA · ANGOLA</span>
+</header>
 <main>
-<section class="hero" id="home"><div class="hero-content"><p class="eyebrow">DISCRIÇÃO · CONFIANÇA · SEGURANÇA</p><h1>O ouro é ouro mesmo quando está <em>coberto de poeira.</em></h1><p class="hero-copy">Compramos todo tipo de ouro. Inicie o seu pedido de avaliação de forma simples e discreta.</p><button class="primary-button" id="start-button" type="button">QUERO VENDER O MEU OURO <span>→</span></button><p class="microcopy">Barras · Anéis · Correntes · Moedas · Brincos</p></div><div class="gold-art" aria-hidden="true"><div class="gold-orb"></div><div class="gold-caption">O VALOR PODE ESTAR MAIS PERTO DO QUE IMAGINA</div></div></section>
-<section class="trust-strip"><div><span>01</span><b>Discrição</b></div><div><span>02</span><b>Confiança</b></div><div><span>03</span><b>Segurança</b></div></section>
-<section class="categories section-wrap"><p class="eyebrow">O QUE COMPRAMOS</p><h2>Que artigo pretende vender?</h2><div class="category-grid"><div class="category-card"><span>▰</span><b>Barras</b></div><div class="category-card"><span>◯</span><b>Anéis</b></div><div class="category-card"><span>⛓</span><b>Correntes</b></div><div class="category-card"><span>◉</span><b>Moedas</b></div><div class="category-card"><span>♧</span><b>Brincos</b></div></div><button class="secondary-button" id="start-button-secondary">Iniciar solicitação</button></section>
-<section class="wizard section-wrap" id="wizard" hidden aria-live="polite"><div class="wizard-top"><div><p class="eyebrow">SOLICITAÇÃO DE AVALIAÇÃO</p><h2 id="step-title">Vamos começar.</h2></div><button class="text-button" id="close-wizard" type="button">Fechar ×</button></div><div class="progress-meta"><span id="step-count"></span><span id="progress-percent"></span></div><div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div><form id="lead-form" novalidate><div id="step-content"></div><p class="form-error" id="form-error" role="alert"></p><div class="wizard-actions"><button class="back-button" id="back-button" type="button">Voltar</button><button class="primary-button next-button" id="next-button" type="button">Continuar →</button></div></form><p class="privacy-note">A avaliação e qualquer proposta dependem da verificação do artigo e confirmação pela KITADI BUSINESS.</p></section>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">DISCRIÇÃO · CONFIANÇA · SEGURANÇA</p>
+    <h1>O ouro é ouro mesmo quando está <em>coberto de poeira.</em></h1>
+    <p>Compramos todo tipo de ouro. Inicie o seu pedido de avaliação de forma simples e discreta.</p>
+    <button class="primary" id="start">QUERO VENDER O MEU OURO <span>→</span></button>
+    <p class="categories-line">Barras · Anéis · Correntes · Moedas · Brincos</p>
+  </div>
+  <div class="gold-visual" aria-hidden="true"><div class="gold-stone"></div><span>O VALOR PODE ESTAR MAIS PERTO DO QUE IMAGINA</span></div>
+</section>
+<section class="trust"><span>DISCRIÇÃO</span><i>•</i><span>CONFIANÇA</span><i>•</i><span>SEGURANÇA</span></section>
+<section class="articles">
+  <p class="eyebrow">O QUE COMPRAMOS</p><h2>Que artigo pretende vender?</h2>
+  <div class="article-grid"><div>▰<b>Barras</b></div><div>◯<b>Anéis</b></div><div>⛓<b>Correntes</b></div><div>◉<b>Moedas</b></div><div>♧<b>Brincos</b></div></div>
+  <button class="secondary" id="start-secondary">Iniciar solicitação</button>
+</section>
+<section class="wizard" id="wizard" hidden aria-live="polite">
+  <div class="wizard-head"><div><p class="eyebrow">SOLICITAÇÃO DE AVALIAÇÃO</p><h2 id="step-title"></h2></div><button id="close" class="close">Fechar ×</button></div>
+  <div class="progress-label"><span id="step-count"></span><span id="percent"></span></div><div class="track"><div id="fill"></div></div>
+  <form id="form" novalidate><div id="step-content"></div><p id="error" role="alert"></p><div class="actions"><button type="button" id="back" class="secondary">Voltar</button><button type="button" id="next" class="primary">Continuar →</button></div></form>
+  <p class="notice">A avaliação e qualquer proposta dependem da verificação do artigo e confirmação pela KITADI BUSINESS.</p>
+</section>
 </main>
-<footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">◇</span><span class="brand-name">KITADI <b>BUSINESS</b></span></a><p>Compramos todo tipo de ouro.</p><p class="footer-values">DISCRIÇÃO • CONFIANÇA • SEGURANÇA</p><p class="footer-location">Luanda / Angola</p><small>© <span id="year"></span> KITADI BUSINESS. Todos os direitos reservados.</small></footer>
-<script src="app.js"></script></body></html>
+<footer><a class="brand" href="#"><span class="brand-mark">◇</span><span>KITADI <b>BUSINESS</b></span></a><p>Compramos todo tipo de ouro.</p><p class="values">DISCRIÇÃO · CONFIANÇA · SEGURANÇA</p><p>Luanda / Angola</p><small>© <span id="year"></span> KITADI BUSINESS</small></footer>
+<script src="app.js"></script>
+</body></html>
