@@ -1,17 +1,21 @@
 # Visual Identity — KITADI BUSINESS v2
 
-Direcção: luxo minimalista, preto e dourado, respeitando o azul claro do cartaz.
+## Direcção
+Luxo minimalista, preto e dourado, respeitando o azul claro presente no logótipo e nos contactos do cartaz.
 
-- Preto: #101010.
-- Dourado: #C8A45D.
-- Marfim: #F5F3EE.
-- Azul de apoio aproximado: #79BDF0.
-- Cinza: #777777.
+## Marca e mensagem
+KITADI BUSINESS
+“O ouro é ouro mesmo quando está coberto de poeira.”
 
-Nome: KITADI BUSINESS.
-Mensagem: “O ouro é ouro mesmo quando está coberto de poeira.”
-Categorias visuais: barras, anéis, correntes, moedas e brincos.
+## Paleta
+- Preto #101010
+- Dourado #C8A45D
+- Marfim #F5F3EE
+- Azul de apoio aproximado #79BDF0
+- Cinza #777777
 
-Tom: directo, discreto, acolhedor e profissional. O foco é a compra de ouro ao cliente, não a venda de ouro pela empresa.
+## Elementos do cartaz
+Peça de ouro coberta de poeira; barras, anéis, correntes, moedas e brincos; valores de discrição, confiança e segurança. A imagem é referência visual, não prova de inventário.
 
-Homepage com um CTA dominante e formulário em passos. Poucos elementos por ecrã.
+## Tom de voz
+Directo, discreto, acolhedor e profissional. Destacar que a empresa compra ouro ao cliente.
