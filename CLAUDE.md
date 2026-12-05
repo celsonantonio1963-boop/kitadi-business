@@ -1,54 +1,57 @@
 # CLAUDE.md — KITADI BUSINESS v2
 
-Lê README.md e todos os documentos em docs/ antes de programar.
+Lê primeiro `README.md` e todos os documentos em `docs/`.
 
-## Actividade
-A KITADI BUSINESS **compra ouro aos clientes**. O site não vende ouro ao visitante. Existe apenas um percurso público: “Quero vender o meu ouro”.
+## Actividade actual
+A KITADI BUSINESS **compra ouro aos clientes**. O visitante entra para vender o seu artigo à empresa. Não criar fluxo de compra de ouro pelo visitante nem catálogo de produtos à venda.
 
-## Tecnologia obrigatória
-Preferir HTML5, CSS3 e JavaScript vanilla, sem frameworks ou dependências pesadas. Deve funcionar como site estático em smartphone, tablet, portátil e desktop.
+## Tecnologia
+Usar HTML5, CSS3 e JavaScript vanilla. Não introduzir React, Next.js, Vue, Angular, Tailwind ou dependências pesadas sem pedido explícito. A aplicação deve funcionar como ficheiros estáticos e adaptar-se a smartphone, tablet, portátil e desktop.
 
-## Conteúdo do cartaz
-- KITADI BUSINESS.
-- “O ouro é ouro mesmo quando está coberto de poeira.”
+## Conteúdo do cartaz fornecido
+- Marca: KITADI BUSINESS.
+- Mensagem: “O ouro é ouro mesmo quando está coberto de poeira.”
 - “Compramos todo tipo de ouro”.
-- Categorias: Barras, Anéis, Correntes, Moedas, Brincos.
-- “A preço justo e acessível”.
-- “Discrição • Confiança • Segurança”.
-- Luanda / Angola.
-- Contactos mostrados: 940 979 348 e 923 690 461.
+- “A preço justo e acessível” (frase publicitária do cartaz; não transformar em garantia de preço).
+- Tipos: Barras, Anéis, Correntes, Moedas, Brincos.
+- Valores: Discrição, Confiança, Segurança.
+- Localização indicada: Luanda / Angola.
+- Contactos indicados: 940 979 348 e 923 690 461.
 - Instagram: @kitadi_business.
+- O cartaz apresenta também Facebook, sem URL.
 
-Os contactos devem ser confirmados antes de produção. Não inventar URL de Facebook nem outros dados.
+## Identidade
+Luxo minimalista preto/dourado, respeitando o azul claro do logótipo e contactos existentes no cartaz.
+- Preto #101010
+- Dourado #C8A45D
+- Marfim #F5F3EE
+- Azul de apoio aproximado #79BDF0
+- Cinza #777777
 
-## Fluxo
-1. Homepage comunica que compramos ouro.
-2. CTA: QUERO VENDER O MEU OURO.
-3. Questionário progressivo, uma pergunta por etapa:
-   - Tipo: Barras, Anéis, Correntes, Moedas, Brincos, Outro.
-   - Estado: Novo, Usado, Danificado.
-   - Peso aproximado em gramas, opcional, com “Não sei”.
-   - Nome.
-   - Telefone.
-   - Tipo de cliente: Particular ou Empresa.
-   - Aceitação dos Termos e Condições e consentimento para contacto.
-4. Resumo editável.
-5. Mensagem pré-preenchida e abertura de WhatsApp após clique explícito.
+## Fluxo obrigatório
+1. Homepage afirma claramente que a KITADI compra ouro.
+2. Um CTA principal: “Quero vender o meu ouro”.
+3. Questionário progressivo, uma pergunta por etapa.
+4. Tipo de artigo: Barras, Anéis, Correntes, Moedas, Brincos, Outro.
+5. Estado: Novo, Usado, Danificado.
+6. Peso aproximado em gramas (opcional; permitir “Não sei”).
+7. Nome.
+8. Número de telefone.
+9. Tipo de cliente: Particular ou Empresa.
+10. Aceitação dos Termos e Condições e autorização para contacto.
+11. Resumo editável e encaminhamento WhatsApp.
 
 ## Quilates
-Não perguntar quilates nem pureza estimada. Não criar opções 9K/14K/18K/22K/24K.
-
-## Visual
-Preto #101010, dourado #C8A45D, marfim #F5F3EE, azul de apoio aproximado #79BDF0 inspirado no cartaz. Luxo minimalista, simples, legível.
-
-## Responsividade
-Mobile-first, viewport meta, CSS Grid/Flexbox, media queries, sem scroll horizontal, botões com áreas de toque confortáveis. Testar smartphone, tablet e desktop, orientação vertical/horizontal e teclado.
+Não perguntar quilates nem pedir ao cliente para qualificar a pureza. Não incluir 9K/14K/18K/22K/24K. A qualificação técnica é responsabilidade da equipa durante a avaliação.
 
 ## WhatsApp
-Configurar número oficial em app.js, formato internacional apenas dígitos. O cartaz apresenta dois números, mas confirmar qual recebe os pedidos. Se não estiver configurado, mostrar aviso e não criar link falso.
+Usar o número oficial confirmado pela empresa. Os números do cartaz (940 979 348 e 923 690 461) são referências e devem ser confirmados. Formar link wa.me com indicativo internacional, apenas dígitos e mensagem URL-encoded. Abrir apenas após clique explícito. Não afirmar que o pedido foi registado se não houver backend.
+
+## Responsividade
+Mobile-first, viewport meta, CSS Grid/Flexbox e media queries. Sem scroll horizontal. Botões e campos acessíveis, áreas de toque confortáveis, tipografia legível em ecrãs pequenos. Testar telemóvel, tablet, desktop e orientação horizontal.
 
 ## Exactidão e segurança
-Não prometer preço final, pagamento imediato, autenticidade garantida ou aceitação automática. O formulário é pré-qualificação, não substitui avaliação física. Não recolher documentos de identificação ou dados bancários. Não afirmar que o pedido foi guardado se não houver backend. Termos e privacidade finais devem ser validados antes do lançamento.
+Não inventar preço, disponibilidade, licenças, garantias, autenticidade ou pagamento imediato. Não pedir documentos de identificação ou dados bancários no formulário inicial. Informações são preliminares. Incluir aviso de que avaliação/proposta depende de verificação e confirmação da KITADI. Termos e privacidade precisam de validação antes da publicação.
 
 ## Entrega
-Implementa os ficheiros estáticos, testa os fluxos, documenta configuração e indica dados ainda por confirmar. Não criar painel administrativo nesta primeira fase.
+Implementar e testar a experiência pública em HTML/CSS/JS. Explicar como abrir o site, onde configurar WhatsApp e o que a equipa ainda precisa confirmar. Não construir painel administrativo nesta fase.
