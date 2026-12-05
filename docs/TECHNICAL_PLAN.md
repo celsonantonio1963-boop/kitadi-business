@@ -1,32 +1,29 @@
 # Technical Plan — KITADI BUSINESS v2
 
 ## Stack
-HTML5 + CSS3 + JavaScript vanilla. Sem framework obrigatório. Ficheiros estáticos fáceis de abrir num navegador moderno.
+HTML5 + CSS3 + JavaScript vanilla. Sem framework obrigatório e sem dependências externas necessárias.
 
 ## Ficheiros
-- index.html
-- styles.css
-- app.js
-- assets/
+- index.html: estrutura e conteúdo.
+- styles.css: layout responsivo.
+- app.js: questionário, validação, resumo e encaminhamento WhatsApp.
+- assets/: recursos locais.
 
 ## Responsividade
-Meta viewport, mobile-first, CSS Grid/Flexbox, media queries, larguras fluidas, sem scroll horizontal, alvos de toque confortáveis. Testar mobile, tablet, desktop e orientação horizontal/vertical.
+Meta viewport, mobile-first, CSS Grid/Flexbox, media queries, larguras fluidas, sem scroll horizontal. Testar smartphone, tablet, desktop e orientação horizontal.
 
 ## WhatsApp
-Configurar o número oficial em app.js, formato internacional apenas dígitos. O cartaz apresenta 940 979 348 e 923 690 461; confirmar qual é o principal e o indicativo correcto antes de produção.
-
-## Dados
-Não requer base de dados na primeira versão. Não afirmar que o pedido foi guardado. O formulário prepara a mensagem e encaminha para WhatsApp.
+Configurar número oficial em app.js. Usar formato internacional apenas dígitos. O cartaz mostra 940 979 348 e 923 690 461; confirmar qual é o contacto principal e indicativo antes de publicar.
 
 ## Critérios de aceitação
-1. O visitante percebe que a KITADI compra ouro.
-2. Existe apenas o fluxo “vender o meu ouro”.
-3. Categorias conforme cartaz + Outro.
-4. Estado novo/usado/danificado.
+1. Visitante entende que KITADI compra artigos de ouro.
+2. Só existe percurso de venda do artigo à KITADI.
+3. Categorias: barras, anéis, correntes, moedas, brincos e outro.
+4. Estado: novo, usado, danificado.
 5. Não existe pergunta de quilates.
-6. Nome, telefone, Particular/Empresa e termos presentes.
-7. Peso opcional e “Não sei”.
-8. Resumo reflecte as respostas.
-9. WhatsApp abre apenas após clique.
-10. Responsivo sem scroll horizontal.
-11. Sem preço final ou promessa de aceitação automática.
+6. Nome, telefone, particular/empresa e aceitação de termos incluídos.
+7. Peso opcional com “Não sei”.
+8. Resumo corresponde às respostas.
+9. WhatsApp abre após clique explícito.
+10. Layout responsivo sem scroll horizontal.
+11. Sem preços ou promessas não confirmadas.
